@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><g transform="translate(24.0 82.0) scale(1.16)"><defs>
+ <linearGradient id="mcti" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F1F3F7"/><stop offset=".35" stop-color="#C9CED8"/><stop offset=".55" stop-color="#E6E9EF"/><stop offset=".8" stop-color="#AEB5C2"/><stop offset="1" stop-color="#D8DCE3"/></linearGradient>
+ <linearGradient id="mcsh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <clipPath id="mccp"><path d="M26 0H374Q400 0 400 26V274Q400 300 374 300H26Q0 300 0 274V26Q0 0 26 0Z"/></clipPath>
+</defs>
+<g clip-path="url(#mccp)">
+<rect width="400" height="300" fill="url(#mcti)"/>
+<rect width="400" height="300" fill="url(#mcsh)" transform="skewX(-20) translate(60 0)"/>
+<g fill="none" stroke="#090A0D" stroke-opacity=".55" stroke-width="3">
+ <path d="M0 62H70Q92 62 92 84V112"/>
+ <path d="M0 238H70Q92 238 92 216V188"/>
+ <path d="M400 62H330Q308 62 308 84V112"/>
+ <path d="M400 238H330Q308 238 308 216V188"/>
+ <path d="M150 0V44"/><path d="M250 0V44"/>
+ <path d="M150 300V256"/><path d="M250 300V256"/>
+</g>
+<g fill="#0B0D12">
+ <rect x="84" y="84" width="26" height="132"/>
+ <rect x="84" y="84" width="96" height="26"/>
+ <rect x="84" y="138" width="74" height="22"/>
+ <rect x="222" y="84" width="26" height="132"/>
+</g>
+<g fill="#FFFFFF" opacity=".22">
+ <rect x="110" y="86" width="1.5" height="130"/>
+ <rect x="248" y="86" width="1.5" height="130"/>
+</g>
+<rect x="268" y="196" width="26" height="20" fill="#2B6CFF"/>
+</g>
+<path d="M26 0H374Q400 0 400 26V274Q400 300 374 300H26Q0 300 0 274V26Q0 0 26 0Z" fill="none" stroke="#6E7686" stroke-width="2"/></g></svg>
