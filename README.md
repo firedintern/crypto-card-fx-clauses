@@ -2,6 +2,8 @@
 
 Advertised foreign-exchange fees on active crypto and stablecoin cards, placed side by side with the verbatim wording in each issuer's own cardholder agreement or official fee schedule.
 
+Live site: https://firedintern.github.io/crypto-card-fx-clauses/
+
 ![Desktop preview](assets/preview-desktop.png)
 
 ## Why this exists
